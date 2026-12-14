@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SetRelay</title>
+        <item>
+            <title>0.3.23</title>
+            <pubDate>Mon, 14 Dec 2026 03:07:11 -0500</pubDate>
+            <sparkle:version>2176</sparkle:version>
+            <sparkle:shortVersionString>0.3.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/austinpresley/SetRelay-Updates/releases/download/swift-mac-v0.3.23-b2176/SetRelay-0.3.23-2176-mac.zip" length="27520183" type="application/octet-stream" sparkle:edSignature="cuvonr2OpYKqMh7kIYdi9Afnxyf5D0Wl7Y/jHUOQCEBRbgUn+9+4HjTCsepMyJNtfv9JPb8WAFbPvDmM26fPAQ=="/>
+        </item>
+    </channel>
+</rss>
