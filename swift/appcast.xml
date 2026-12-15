@@ -3,6 +3,15 @@
     <channel>
         <title>SetRelay</title>
         <item>
+            <title>0.3.24</title>
+            <pubDate>Mon, 14 Dec 2026 20:32:52 -0500</pubDate>
+            <sparkle:version>2206</sparkle:version>
+            <sparkle:shortVersionString>0.3.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/austinpresley/SetRelay-Updates/releases/download/swift-mac-v0.3.24-b2206/SetRelay-0.3.24-2206-mac.zip" length="28818373" type="application/octet-stream" sparkle:edSignature="lMf+EeyyJUr0n0LDYpsmPTvwRTFTLqv67qac0yAyrlnZLWUJzOgbeG25unv7iF5Ej3NW41+CIyk71hqxTEFABg=="/>
+        </item>
+        <item>
             <title>0.3.23</title>
             <pubDate>Mon, 14 Dec 2026 03:07:11 -0500</pubDate>
             <sparkle:version>2176</sparkle:version>
